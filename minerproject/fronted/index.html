@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart File Search Engine</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="navbar">
+        <div class="brand">
+            <span class="brand-icon">S</span>
+            <span>Smart<span class="brand-light">Search</span></span>
+        </div>
+        <span class="status">DOCUMENT SEARCH</span>
+    </header>
+
+    <main class="main-content">
+
+        <section class="hero">
+            <div class="eyebrow">YOUR DOCUMENTS, DISCOVERED</div>
+            <h1>Find anything.<br><span>Instantly.</span></h1>
+            <p class="subtitle">
+                Search your documents by keywords and find relevant files faster.
+            </p>
+
+            <form id="searchForm" class="search-form">
+                <span class="search-icon">⌕</span>
+                <input type="text" id="searchInput" placeholder="Search for java, oop, javascript..."
+                    autocomplete="off">
+                <button type="submit" id="searchButton">Search</button>
+            </form>
+
+            <div class="search-hint">
+                <span>↵</span> Press Enter to search
+                <span class="hint-dot">•</span>
+                Try: <button class="suggestion" data-query="java">java</button>
+                <button class="suggestion" data-query="java oop">java oop</button>
+            </div>
+        </section>
+
+        <section class="history-section">
+            <div class="history-heading">
+                <h2>Recent Searches</h2>
+                <span>Last 8 searches</span>
+            </div>
+
+            <div id="recentSearches" class="recent-searches">
+            </div>
+        </section>
+
+        <section class="results-section">
+            <div class="results-heading">
+                <div>
+                    <h2>Search results</h2>
+                    <p id="resultsMessage">Your results will appear here.</p>
+                </div>
+                <span class="result-count" id="resultCount">0 results</span>
+            </div>
+
+            <div id="resultsContainer" class="results-container">
+                <div class="empty-state">
+                    <div class="empty-icon">⌕</div>
+                    <h3>Ready when you are</h3>
+                    <p>Enter a keyword above to explore your documents.</p>
+                </div>
+            </div>
+        </section>
+
+        <footer>
+            <span>SmartSearch</span>
+            <span>Built with Java & Web Technologies</span>
+        </footer>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
